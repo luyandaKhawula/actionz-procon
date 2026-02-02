@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Actionz Procon - Agricultural Training Excellence</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #0F5132 0%, #1a7a4d 100%);
+        }
+        .gold-accent {
+            color: #D4A137;
+        }
+        .gold-bg {
+            background-color: #D4A137;
+        }
+        .green-primary {
+            background-color: #0F5132;
+        }
+        .hover-lift {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .hover-lift:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+        .mobile-menu {
+            display: none;
+        }
+        .mobile-menu.active {
+            display: block;
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <!-- Header/Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <!-- Logo -->
+                <div class="flex items-center space-x-3">
+                    <img src="Actionz procon pty ltd logo.png" alt="Actionz Procon Logo" class="h-32 w-auto">
+                    <!-- <div>
+                        <h1 class="text-xl font-bold" style="color: #0F5132;">Actionz Procon</h1>
+                        <p class="text-xs text-gray-600">Agricultural Training Excellence</p>
+                    </div> -->
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <ul class="hidden md:flex space-x-8 items-center">
+                    <li><a href="index.html" class="font-semibold" style="color: #0F5132;">Home</a></li>
+                    <li><a href="about.html" class="text-gray-700 hover:text-[#0F5132] transition">About Us</a></li>
+                    <li><a href="courses.html" class="text-gray-700 hover:text-[#0F5132] transition">Courses</a></li>
+                    <li><a href="accreditation.html" class="text-gray-700 hover:text-[#0F5132] transition">Accreditation</a></li>
+                    <li><a href="contact.html" class="text-gray-700 hover:text-[#0F5132] transition">Contact</a></li>
+                    <li><a href="register.html" class="px-6 py-2 rounded-lg text-white font-semibold hover:opacity-90 transition" style="background-color: #D4A137;">Apply Now</a></li>
+                </ul>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobileMenuBtn" class="md:hidden text-2xl" style="color: #0F5132;">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+            
+            <!-- Mobile Navigation -->
+            <div id="mobileMenu" class="mobile-menu md:hidden mt-4 pb-4">
+                <ul class="flex flex-col space-y-3">
+                    <li><a href="index.html" class="block py-2 font-semibold" style="color: #0F5132;">Home</a></li>
+                    <li><a href="about.html" class="block py-2 text-gray-700">About Us</a></li>
+                    <li><a href="courses.html" class="block py-2 text-gray-700">Courses</a></li>
+                    <li><a href="accreditation.html" class="block py-2 text-gray-700">Accreditation</a></li>
+                    <li><a href="contact.html" class="block py-2 text-gray-700">Contact</a></li>
+                    <li><a href="register.html" class="block px-6 py-2 rounded-lg text-white font-semibold text-center" style="background-color: #D4A137;">Apply Now</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-gradient text-white py-20 md:py-32">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-4xl md:text-6xl font-bold mb-6">Empowering South Africa's Farmers Through Quality Agricultural Training</h2>
+                <p class="text-xl md:text-2xl mb-8 text-gray-100">AgriSETA-accredited programs designed to transform emerging farmers into skilled agricultural professionals</p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="register.html" class="px-8 py-4 rounded-lg text-white font-bold text-lg hover:opacity-90 transition shadow-lg" style="background-color: #D4A137;">
+                        <i class="fas fa-edit mr-2"></i>Apply Now
+                    </a>
+                    <a href="courses.html" class="px-8 py-4 bg-white rounded-lg font-bold text-lg hover:bg-gray-100 transition shadow-lg" style="color: #0F5132;">
+                        <i class="fas fa-graduation-cap mr-2"></i>View Courses
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Summary Section -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="max-w-5xl mx-auto">
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h3 class="text-3xl md:text-4xl font-bold mb-6" style="color: #0F5132;">About Actionz Procon</h3>
+                        <p class="text-lg text-gray-700 mb-6">Actionz Procon (Pty) Ltd is an AgriSETA-accredited agricultural training provider based in Melmoth, KwaZulu-Natal. We are committed to empowering communities by equipping learners with the practical and theoretical knowledge required to succeed in various agricultural sectors.</p>
+                        <p class="text-lg text-gray-700 mb-6">Our training programs combine hands-on experience with comprehensive theoretical education, ensuring our graduates are workplace-ready and capable of driving sustainable farming practices.</p>
+                        <a href="about.html" class="inline-block px-6 py-3 rounded-lg text-white font-semibold hover:opacity-90 transition" style="background-color: #0F5132;">
+                            Learn More About Us <i class="fas fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="text-center p-6 bg-white rounded-lg shadow-md hover-lift">
+                            <i class="fas fa-certificate text-5xl mb-4" style="color: #D4A137;"></i>
+                            <h4 class="text-2xl font-bold mb-2" style="color: #0F5132;">AgriSETA</h4>
+                            <p class="text-gray-600">Accredited</p>
+                        </div>
+                        <div class="text-center p-6 bg-white rounded-lg shadow-md hover-lift">
+                            <i class="fas fa-users text-5xl mb-4" style="color: #D4A137;"></i>
+                            <h4 class="text-2xl font-bold mb-2" style="color: #0F5132;">500+</h4>
+                            <p class="text-gray-600">Trained Learners</p>
+                        </div>
+                        <div class="text-center p-6 bg-white rounded-lg shadow-md hover-lift">
+                            <i class="fas fa-award text-5xl mb-4" style="color: #D4A137;"></i>
+                            <h4 class="text-2xl font-bold mb-2" style="color: #0F5132;">4</h4>
+                            <p class="text-gray-600">Certified Courses</p>
+                        </div>
+                        <div class="text-center p-6 bg-white rounded-lg shadow-md hover-lift">
+                            <i class="fas fa-seedling text-5xl mb-4" style="color: #D4A137;"></i>
+                            <h4 class="text-2xl font-bold mb-2" style="color: #0F5132;">100%</h4>
+                            <p class="text-gray-600">Practical Focus</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Courses Section -->
+    <section class="py-16">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h3 class="text-3xl md:text-4xl font-bold mb-4" style="color: #0F5132;">Our Training Programs</h3>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">NQF Level 2 certified courses designed to build practical farming skills and theoretical knowledge</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-6 max-w-7xl mx-auto">
+                <!-- Course 1 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover-lift">
+                    <div class="h-48 flex items-center justify-center" style="background: linear-gradient(135deg, #0F5132 0%, #1a7a4d 100%);">
+                        <i class="fas fa-tractor text-6xl text-white"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-sm font-semibold mb-2" style="color: #D4A137;">SAQA ID: 48977</div>
+                        <h4 class="text-xl font-bold mb-3" style="color: #0F5132;">Mixed Farming Systems</h4>
+                        <p class="text-gray-600 mb-4">Comprehensive training in integrated crop and livestock production systems for sustainable farming operations.</p>
+                        <div class="flex items-center text-sm text-gray-500 mb-4">
+                            <i class="far fa-clock mr-2"></i>
+                            <span>12-18 months</span>
+                        </div>
+                        <a href="courses.html" class="block w-full text-center px-4 py-2 rounded-lg text-white font-semibold hover:opacity-90 transition" style="background-color: #0F5132;">
+                            View Details
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Course 2 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover-lift">
+                    <div class="h-48 flex items-center justify-center" style="background: linear-gradient(135deg, #0F5132 0%, #1a7a4d 100%);">
+                        <i class="fas fa-leaf text-6xl text-white"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-sm font-semibold mb-2" style="color: #D4A137;">SAQA ID: 48975</div>
+                        <h4 class="text-xl font-bold mb-3" style="color: #0F5132;">Plant Production</h4>
+                        <p class="text-gray-600 mb-4">Master crop cultivation techniques, soil management, pest control, and sustainable plant production practices.</p>
+                        <div class="flex items-center text-sm text-gray-500 mb-4">
+                            <i class="far fa-clock mr-2"></i>
+                            <span>12-18 months</span>
+                        </div>
+                        <a href="courses.html" class="block w-full text-center px-4 py-2 rounded-lg text-white font-semibold hover:opacity-90 transition" style="background-color: #0F5132;">
+                            View Details
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Course 3 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover-lift">
+                    <div class="h-48 flex items-center justify-center" style="background: linear-gradient(135deg, #0F5132 0%, #1a7a4d 100%);">
+                        <i class="fas fa-drumstick-bite text-6xl text-white"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-sm font-semibold mb-2" style="color: #D4A137;">SAQA ID: 49582</div>
+                        <h4 class="text-xl font-bold mb-3" style="color: #0F5132;">Poultry Production</h4>
+                        <p class="text-gray-600 mb-4">Learn modern poultry farming methods, disease management, nutrition, and business operations.</p>
+                        <div class="flex items-center text-sm text-gray-500 mb-4">
+                            <i class="far fa-clock mr-2"></i>
+                            <span>12-18 months</span>
+                        </div>
+                        <a href="courses.html" class="block w-full text-center px-4 py-2 rounded-lg text-white font-semibold hover:opacity-90 transition" style="background-color: #0F5132;">
+                            View Details
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Course 4 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover-lift">
+                    <div class="h-48 flex items-center justify-center" style="background: linear-gradient(135deg, #0F5132 0%, #1a7a4d 100%);">
+                        <i class="fas fa-cow text-6xl text-white"></i>
+                    </div>
+                    <div class="p-6">
+                        <div class="text-sm font-semibold mb-2" style="color: #D4A137;">SAQA ID: 48976</div>
+                        <h4 class="text-xl font-bold mb-3" style="color: #0F5132;">Animal Production</h4>
+                        <p class="text-gray-600 mb-4">Develop expertise in livestock management, breeding, nutrition, health care, and animal husbandry.</p>
+                        <div class="flex items-center text-sm text-gray-500 mb-4">
+                            <i class="far fa-clock mr-2"></i>
+                            <span>12-18 months</span>
+                        </div>
+                        <a href="courses.html" class="block w-full text-center px-4 py-2 rounded-lg text-white font-semibold hover:opacity-90 transition" style="background-color: #0F5132;">
+                            View Details
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h3 class="text-3xl md:text-4xl font-bold mb-4" style="color: #0F5132;">Why Choose Actionz Procon?</h3>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">We deliver exceptional agricultural training that transforms lives and communities</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <div class="bg-white p-8 rounded-xl shadow-md hover-lift text-center">
+                    <div class="w-16 h-16 mx-auto mb-4 rounded-full flex items-center justify-center" style="background-color: #0F5132;">
+                        <i class="fas fa-chalkboard-teacher text-2xl text-white"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3" style="color: #0F5132;">Expert Trainers</h4>
+                    <p class="text-gray-600">Learn from experienced agricultural professionals with years of practical farming and teaching expertise.</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-md hover-lift text-center">
+                    <div class="w-16 h-16 mx-auto mb-4 rounded-full flex items-center justify-center" style="background-color: #0F5132;">
+                        <i class="fas fa-hands-helping text-2xl text-white"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3" style="color: #0F5132;">Hands-On Learning</h4>
+                    <p class="text-gray-600">Practical, real-world training that combines theory with extensive fieldwork and farm-based experience.</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-md hover-lift text-center">
+                    <div class="w-16 h-16 mx-auto mb-4 rounded-full flex items-center justify-center" style="background-color: #0F5132;">
+                        <i class="fas fa-certificate text-2xl text-white"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3" style="color: #0F5132;">AgriSETA Accredited</h4>
+                    <p class="text-gray-600">All our programs are officially accredited, ensuring nationally recognized qualifications.</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-md hover-lift text-center">
+                    <div class="w-16 h-16 mx-auto mb-4 rounded-full flex items-center justify-center" style="background-color: #0F5132;">
+                        <i class="fas fa-briefcase text-2xl text-white"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3" style="color: #0F5132;">Job-Ready Skills</h4>
+                    <p class="text-gray-600">Training designed to make you immediately employable or capable of starting your own farming enterprise.</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-md hover-lift text-center">
+                    <div class="w-16 h-16 mx-auto mb-4 rounded-full flex items-center justify-center" style="background-color: #0F5132;">
+                        <i class="fas fa-heart text-2xl text-white"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3" style="color: #0F5132;">Community Focus</h4>
+                    <p class="text-gray-600">Committed to empowering rural communities and contributing to food security in South Africa.</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-md hover-lift text-center">
+                    <div class="w-16 h-16 mx-auto mb-4 rounded-full flex items-center justify-center" style="background-color: #0F5132;">
+                        <i class="fas fa-seedling text-2xl text-white"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3" style="color: #0F5132;">Sustainable Practices</h4>
+                    <p class="text-gray-600">Learn environmentally responsible farming methods that protect our land for future generations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Accreditation Badges Section -->
+    <section class="py-16">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center">
+                <h3 class="text-3xl md:text-4xl font-bold mb-6" style="color: #0F5132;">Officially Accredited Training</h3>
+                <p class="text-xl text-gray-600 mb-12">Our programs are recognized and accredited by leading agricultural authorities in South Africa</p>
+                
+                <div class="flex flex-wrap justify-center items-center gap-8">
+                    <div class="bg-white p-6 rounded-xl shadow-lg w-48 h-48 flex flex-col items-center justify-center hover-lift">
+                        <i class="fas fa-stamp text-6xl mb-4" style="color: #0F5132;"></i>
+                        <h4 class="font-bold text-lg" style="color: #0F5132;">AgriSETA</h4>
+                        <p class="text-sm text-gray-600">Accredited</p>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-xl shadow-lg w-48 h-48 flex flex-col items-center justify-center hover-lift">
+                        <i class="fas fa-award text-6xl mb-4" style="color: #D4A137;"></i>
+                        <h4 class="font-bold text-lg" style="color: #0F5132;">NQF Level 2</h4>
+                        <p class="text-sm text-gray-600">Certified</p>
+                    </div>
+                    
+                    <div class="bg-white p-6 rounded-xl shadow-lg w-48 h-48 flex flex-col items-center justify-center hover-lift">
+                        <i class="fas fa-check-circle text-6xl mb-4" style="color: #0F5132;"></i>
+                        <h4 class="font-bold text-lg" style="color: #0F5132;">SAQA</h4>
+                        <p class="text-sm text-gray-600">Registered</p>
+                    </div>
+                </div>
+                
+                <div class="mt-8">
+                    <a href="accreditation.html" class="inline-block px-8 py-3 rounded-lg text-white font-semibold hover:opacity-90 transition" style="background-color: #0F5132;">
+                        Learn More About Our Accreditation
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <!-- <section class="py-16" style="background: linear-gradient(135deg, #0F5132 0%, #1a7a4d 100%);">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h3 class="text-3xl md:text-4xl font-bold mb-4 text-white">What Our Graduates Say</h3>
+                <p class="text-xl text-gray-100 max-w-3xl mx-auto">Real stories from farmers who transformed their lives through our training programs</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                <div class="bg-white p-8 rounded-xl shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="w-16 h-16 rounded-full flex items-center justify-center mr-4" style="background-color: #D4A137;">
+                            <i class="fas fa-user text-2xl text-white"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg" style="color: #0F5132;">Sipho Mthembu</h4>
+                            <p class="text-sm text-gray-600">Mixed Farming Graduate</p>
+                        </div>
+                    </div>
+                    <div class="mb-4">
+                        <i class="fas fa-star" style="color: #D4A137;"></i>
+                        <i class="fas fa-star" style="color: #D4A137;"></i>
+                        <i class="fas fa-star" style="color: #D4A137;"></i>
+                        <i class="fas fa-star" style="color: #D4A137;"></i>
+                        <i class="fas fa-star" style="color: #D4A137;"></i>
+                    </div>
+                    <p class="text-gray-700 italic">"Actionz Procon transformed my understanding of farming. The hands-on training was invaluable, and now I'm successfully running my own mixed farming operation. The skills I learned here changed my life and my community."</p>
+                </div>
+                
+                <div class="bg-white p-8 rounded-xl shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <div class="w-16 h-16 rounded-full flex items-center justify-center mr-4" style="background-color: #D4A137;">
+                            <i class="fas fa-user text-2xl text-white"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg" style="color: #0F5132;">Nomusa Khumalo</h4>
+                            <p class="text-sm text-gray-600">Plant Production Graduate</p>
+                        </div>
+                    </div>
+                    <div class="mb-4">
+                        <i class="fas fa-star" style="color: #D4A137;"></i>
+                        <i class="fas fa-star" style="color: #D4A137;"></i>
+                        <i class="fas fa-star" style="color: #D4A137;"></i>
+                        <i class="fas fa-star" style="color: #D4A137;"></i>
+                        <i class="fas fa-star" style="color: #D4A137;"></i>
+                    </div>
+                    <p class="text-gray-700 italic">"The trainers at Actionz Procon are incredible! They made complex agricultural concepts easy to understand. I now have the confidence and knowledge to manage large-scale crop production. Thank you for this opportunity!"</p>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- CTA Section -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center bg-white p-12 rounded-2xl shadow-xl">
+                <h3 class="text-3xl md:text-4xl font-bold mb-6" style="color: #0F5132;">Ready to Start Your Agricultural Journey?</h3>
+                <p class="text-xl text-gray-600 mb-8">Join hundreds of successful farmers who have transformed their lives through our training programs. Apply today and take the first step toward a brighter future.</p>
+                
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="register.html" class="px-8 py-4 rounded-lg text-white font-bold text-lg hover:opacity-90 transition shadow-lg" style="background-color: #D4A137;">
+                        <i class="fas fa-edit mr-2"></i>Register Now
+                    </a>
+                    <a href="contact.html" class="px-8 py-4 rounded-lg font-bold text-lg hover:opacity-90 transition shadow-lg" style="background-color: #0F5132; color: white;">
+                        <i class="fas fa-phone mr-2"></i>Contact Us
+                    </a>
+                </div>
+                
+                <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-6 text-gray-700">
+                    <div class="flex items-center">
+                        <i class="fas fa-phone-alt mr-2" style="color: #0F5132;"></i>
+                        <span>072 394 7740</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fab fa-whatsapp mr-2" style="color: #25D366;"></i>
+                        <span>083 246 2421</span>
+                    </div>
+                    <div class="flex items-center">
+                        <i class="fas fa-envelope mr-2" style="color: #0F5132;"></i>
+                        <span>actionzprocon@gmail.com</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 text-white" style="background-color: #0F5132;">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h4 class="text-xl font-bold mb-4">Actionz Procon</h4>
+                    <p class="text-gray-200 mb-4">AgriSETA-accredited agricultural training provider committed to empowering farmers and communities.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-white hover:text-[#D4A137] transition"><i class="fab fa-facebook-f text-xl"></i></a>
+                        <a href="#" class="text-white hover:text-[#D4A137] transition"><i class="fab fa-twitter text-xl"></i></a>
+                        <a href="#" class="text-white hover:text-[#D4A137] transition"><i class="fab fa-linkedin-in text-xl"></i></a>
+                        <a href="#" class="text-white hover:text-[#D4A137] transition"><i class="fab fa-instagram text-xl"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-xl font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-200 hover:text-[#D4A137] transition">Home</a></li>
+                        <li><a href="about.html" class="text-gray-200 hover:text-[#D4A137] transition">About Us</a></li>
+                        <li><a href="courses.html" class="text-gray-200 hover:text-[#D4A137] transition">Courses</a></li>
+                        <li><a href="accreditation.html" class="text-gray-200 hover:text-[#D4A137] transition">Accreditation</a></li>
+                        <li><a href="register.html" class="text-gray-200 hover:text-[#D4A137] transition">Apply Now</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-xl font-bold mb-4">Our Courses</h4>
+                    <ul class="space-y-2 text-gray-200">
+                        <li>Mixed Farming Systems</li>
+                        <li>Plant Production</li>
+                        <li>Poultry Production</li>
+                        <li>Animal Production</li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-xl font-bold mb-4">Contact Info</h4>
+                    <ul class="space-y-3 text-gray-200">
+                        <li><i class="fas fa-map-marker-alt mr-2"></i>Melmoth, KwaZulu-Natal</li>
+                        <li><i class="fas fa-phone mr-2"></i>072 394 7740</li>
+                        <li><i class="fab fa-whatsapp mr-2"></i>083 246 2421</li>
+                        <li><i class="fas fa-envelope mr-2"></i>actionzprocon@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-600 pt-6 text-center text-gray-200">
+                <p>&copy; 2024 Actionz Procon (Pty) Ltd. All rights reserved. | AgriSETA Accredited Training Provider</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/27832462421" target="_blank" class="fixed bottom-6 right-6 w-16 h-16 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-transform z-50" style="background-color: #25D366;">
+        <i class="fab fa-whatsapp text-3xl text-white"></i>
+    </a>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

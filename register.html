@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register - Actionz Procon</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #0F5132 0%, #1a7a4d 100%);
+        }
+        .gold-accent {
+            color: #D4A137;
+        }
+        .gold-bg {
+            background-color: #D4A137;
+        }
+        .green-primary {
+            background-color: #0F5132;
+        }
+        .hover-lift {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .hover-lift:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+        .mobile-menu {
+            display: none;
+        }
+        .mobile-menu.active {
+            display: block;
+        }
+        .success-message {
+            display: none;
+        }
+        .success-message.active {
+            display: block;
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <!-- Header/Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <!-- Logo -->
+                <div class="flex items-center space-x-3">
+                    <img src="Actionz procon pty ltd logo.png" alt="Actionz Procon Logo" class="h-32 w-auto">
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <ul class="hidden md:flex space-x-8 items-center">
+                    <li><a href="index.html" class="text-gray-700 hover:text-[#0F5132] transition">Home</a></li>
+                    <li><a href="about.html" class="text-gray-700 hover:text-[#0F5132] transition">About Us</a></li>
+                    <li><a href="courses.html" class="text-gray-700 hover:text-[#0F5132] transition">Courses</a></li>
+                    <li><a href="accreditation.html" class="text-gray-700 hover:text-[#0F5132] transition">Accreditation</a></li>
+                    <li><a href="contact.html" class="text-gray-700 hover:text-[#0F5132] transition">Contact</a></li>
+                    <li><a href="register.html" class="px-6 py-2 rounded-lg text-white font-semibold" style="background-color: #D4A137;">Apply Now</a></li>
+                </ul>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobileMenuBtn" class="md:hidden text-2xl" style="color: #0F5132;">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+            
+            <!-- Mobile Navigation -->
+            <div id="mobileMenu" class="mobile-menu md:hidden mt-4 pb-4">
+                <ul class="flex flex-col space-y-3">
+                    <li><a href="index.html" class="block py-2 text-gray-700">Home</a></li>
+                    <li><a href="about.html" class="block py-2 text-gray-700">About Us</a></li>
+                    <li><a href="courses.html" class="block py-2 text-gray-700">Courses</a></li>
+                    <li><a href="accreditation.html" class="block py-2 text-gray-700">Accreditation</a></li>
+                    <li><a href="contact.html" class="block py-2 text-gray-700">Contact</a></li>
+                    <li><a href="register.html" class="block px-6 py-2 rounded-lg text-white font-semibold text-center" style="background-color: #D4A137;">Apply Now</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="hero-gradient text-white py-16">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Apply Now</h2>
+                <p class="text-xl text-gray-100">Take the first step toward a successful agricultural career. Complete the application form below.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Application Form Section -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <!-- Success Message -->
+                <div id="successMessage" class="success-message mb-8 bg-green-50 border-2 border-green-500 rounded-xl p-8 text-center">
+                    <i class="fas fa-check-circle text-6xl text-green-500 mb-4"></i>
+                    <h3 class="text-2xl font-bold text-green-800 mb-4">Application Submitted Successfully!</h3>
+                    <p class="text-lg text-green-700 mb-6">Thank you for applying to Actionz Procon. We have received your application and will contact you shortly to discuss the next steps.</p>
+                    <div class="space-y-2 text-green-700">
+                        <p><strong>What happens next?</strong></p>
+                        <p>Our admissions team will review your application within 2-3 business days.</p>
+                        <p>You will receive a confirmation email at the address you provided.</p>
+                        <p>We will contact you via phone or email to discuss program details and enrollment.</p>
+                    </div>
+                </div>
+
+                <!-- Application Form -->
+                <div id="applicationForm" class="bg-white rounded-xl shadow-lg p-8 md:p-12">
+                    <div class="mb-8 text-center">
+                        <h3 class="text-3xl font-bold mb-4" style="color: #0F5132;">Student Application Form</h3>
+                        <p class="text-lg text-gray-600">Please complete all required fields. We'll contact you within 2-3 business days.</p>
+                    </div>
+
+                    <form id="registrationForm" class="space-y-6">
+                        <!-- Personal Information Section -->
+                        <div class="border-b border-gray-200 pb-6">
+                            <h4 class="text-xl font-bold mb-4" style="color: #0F5132;">Personal Information</h4>
+                            
+                            <div class="grid md:grid-cols-2 gap-6">
+                                <div>
+                                    <label class="block text-sm font-semibold text-gray-700 mb-2">
+                                        Full Name <span class="text-red-500">*</span>
+                                    </label>
+                                    <input type="text" name="fullName" required 
+                                           class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#0F5132] focus:border-transparent"
+                                           placeholder="Enter your full name">
+                                </div>
+                                
+                                <div>
+                                    <label class="block text-sm font-semibold text-gray-700 mb-2">
+                                        ID Number <span class="text-red-500">*</span>
+                                    </label>
+                                    <input type="text" name="idNumber" required 
+                                           class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#0F5132] focus:border-transparent"
+                                           placeholder="Enter your ID number">
+                                </div>
+                                
+                                <div>
+                                    <label class="block text-sm font-semibold text-gray-700 mb-2">
+                                        Date of Birth <span class="text-red-500">*</span>
+                                    </label>
+                                    <input type="date" name="dateOfBirth" required 
+                                           class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#0F5132] focus:border-transparent">
+                                </div>
+                                
+                                <div>
+                                    <label class="block text-sm font-semibold text-gray-700 mb-2">
+                                        Gender <span class="text-red-500">*</span>
+                                    </label>
+                                    <select name="gender" required 
+                                            class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#0F5132] focus:border-transparent">
+                                        <option value="">Select gender</option>
+                                        <option value="Male">Male</option>
+                                        <option value="Female">Female</option>
+                                        <option value="Other">Other</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Contact Information Section -->
+                        <div class="border-b border-gray-200 pb-6">
+                            <h4 class="text-xl font-bold mb-4" style="color: #0F5132;">Contact Information</h4>
+                            
+                            <div class="grid md:grid-cols-2 gap-6">
+                                <div>
+                                    <label class="block text-sm font-semibold text-gray-700 mb-2">
+                                        Email Address <span class="text-red-500">*</span>
+                                    </label>
+                                    <input type="email" name="email" required 
+                                           class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#0F5132] focus:border-transparent"
+                                           placeholder="your.email@example.com">
+                                </div>
+                                
+                                <div>
+                                    <label class="block text-sm font-semibold text-gray-700 mb-2">
+                                        Phone Number <span class="text-red-500">*</span>
+                                    </label>
+                                    <input type="tel" name="phone" required 
+                                           class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#0F5132] focus:border-transparent"
+                                           placeholder="e.g., 072 123 4567">
+                                </div>
+                                
+                                <div class="md:col-span-2">
+                                    <label class="block text-sm font-semibold text-gray-700 mb-2">
+                                        Physical Address <span class="text-red-500">*</span>
+                                    </label>
+                                    <textarea name="address" required rows="3"
+                                              class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#0F5132] focus:border-transparent"
+                                              placeholder="Enter your full physical address"></textarea>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Education Background Section -->
+                        <div class="border-b border-gray-200 pb-6">
+                            <h4 class="text-xl font-bold mb-4" style="color: #0F5132;">Education Background</h4>
+                            
+                            <div class="space-y-6">
+                                <div>
+                                    <label class="block text-sm font-semibold text-gray-700 mb-2">
+                                        Highest Grade Completed <span class="text-red-500">*</span>
+                                    </label>
+                                    <select name="highestGrade" required 
+                                            class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#0F5132] focus:border-transparent">
+                                        <option value="">Select grade</option>
+                                        <option value="Grade 9">Grade 9</option>
+                                        <option value="Grade 10">Grade 10</option>
+                                        <option value="Grade 11">Grade 11</option>
+                                        <option value="Grade 12">Grade 12 (Matric)</option>
+                                        <option value="Higher">Higher Education</option>
+                                    </select>
+                                </div>
+                                
+                                <div>
+                                    <label class="block text-sm font-semibold text-gray-700 mb-2">
+                                        Do you have any prior agricultural experience?
+                                    </label>
+                                    <div class="space-y-2">
+                                        <label class="flex items-center">
+                                            <input type="radio" name="agricExperience" value="Yes" class="mr-2">
+                                            <span class="text-gray-700">Yes</span>
+                                        </label>
+                                        <label class="flex items-center">
+                                            <input type="radio" name="agricExperience" value="No" class="mr-2" checked>
+                                            <span class="text-gray-700">No</span>
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Course Selection Section -->
+                        <div class="border-b border-gray-200 pb-6">
+                            <h4 class="text-xl font-bold mb-4" style="color: #0F5132;">Course Selection</h4>
+                            
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-700 mb-2">
+                                    Which course are you interested in? <span class="text-red-500">*</span>
+                                </label>
+                                <select name="courseInterested" required 
+                                        class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#0F5132] focus:border-transparent">
+                                    <option value="">Select a course</option>
+                                    <option value="SAQA ID 48977 - Mixed Farming Systems">SAQA ID 48977 - National Certificate: Mixed Farming Systems</option>
+                                    <option value="SAQA ID 48975 - Plant Production">SAQA ID 48975 - National Certificate: Plant Production</option>
+                                    <option value="SAQA ID 49582 - Poultry Production">SAQA ID 49582 - National Certificate: Poultry Production</option>
+                                    <option value="SAQA ID 48976 - Animal Production">SAQA ID 48976 - National Certificate: Animal Production</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Additional Information Section -->
+                        <div class="pb-6">
+                            <h4 class="text-xl font-bold mb-4" style="color: #0F5132;">Additional Information</h4>
+                            
+                            <div class="space-y-6">
+                                <div>
+                                    <label class="block text-sm font-semibold text-gray-700 mb-2">
+                                        How did you hear about us?
+                                    </label>
+                                    <select name="referralSource" 
+                                            class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#0F5132] focus:border-transparent">
+                                        <option value="">Select an option</option>
+                                        <option value="Friend/Family">Friend or Family Member</option>
+                                        <option value="Social Media">Social Media</option>
+                                        <option value="Internet Search">Internet Search</option>
+                                        <option value="Community Event">Community Event</option>
+                                        <option value="Advertisement">Advertisement</option>
+                                        <option value="Other">Other</option>
+                                    </select>
+                                </div>
+                                
+                                <div>
+                                    <label class="block text-sm font-semibold text-gray-700 mb-2">
+                                        Additional Comments or Questions
+                                    </label>
+                                    <textarea name="message" rows="4"
+                                              class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#0F5132] focus:border-transparent"
+                                              placeholder="Tell us more about your goals, ask questions, or share any special circumstances..."></textarea>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Terms and Conditions -->
+                        <div class="pb-6">
+                            <label class="flex items-start">
+                                <input type="checkbox" name="termsAccepted" required class="mt-1 mr-3">
+                                <span class="text-sm text-gray-700">
+                                    I confirm that the information provided is accurate and I agree to be contacted by Actionz Procon regarding my application. I understand that acceptance into the program is subject to meeting all entry requirements. <span class="text-red-500">*</span>
+                                </span>
+                            </label>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <div class="text-center">
+                            <button type="submit" 
+                                    class="px-12 py-4 rounded-lg text-white font-bold text-lg hover:opacity-90 transition shadow-lg" 
+                                    style="background-color: #D4A137;">
+                                <i class="fas fa-paper-plane mr-2"></i>Submit Application
+                            </button>
+                            <p class="text-sm text-gray-600 mt-4">We typically respond within 2-3 business days</p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Info Section -->
+    <section class="py-16">
+        <div class="container mx-auto px-4">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-12">
+                    <h3 class="text-3xl md:text-4xl font-bold mb-4" style="color: #0F5132;">What Happens After You Apply?</h3>
+                </div>
+                
+                <div class="grid md:grid-cols-4 gap-6">
+                    <div class="text-center">
+                        <div class="w-20 h-20 mx-auto rounded-full flex items-center justify-center mb-4" style="background-color: #0F5132;">
+                            <i class="fas fa-file-alt text-3xl text-white"></i>
+                        </div>
+                        <h4 class="text-lg font-bold mb-2" style="color: #0F5132;">1. Application Review</h4>
+                        <p class="text-gray-600">We review your application within 2-3 business days</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="w-20 h-20 mx-auto rounded-full flex items-center justify-center mb-4" style="background-color: #0F5132;">
+                            <i class="fas fa-phone text-3xl text-white"></i>
+                        </div>
+                        <h4 class="text-lg font-bold mb-2" style="color: #0F5132;">2. Contact & Interview</h4>
+                        <p class="text-gray-600">We contact you to discuss your goals and answer questions</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="w-20 h-20 mx-auto rounded-full flex items-center justify-center mb-4" style="background-color: #0F5132;">
+                            <i class="fas fa-clipboard-check text-3xl text-white"></i>
+                        </div>
+                        <h4 class="text-lg font-bold mb-2" style="color: #0F5132;">3. Enrollment</h4>
+                        <p class="text-gray-600">Complete enrollment process and receive start date</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="w-20 h-20 mx-auto rounded-full flex items-center justify-center mb-4" style="background-color: #D4A137;">
+                            <i class="fas fa-graduation-cap text-3xl text-white"></i>
+                        </div>
+                        <h4 class="text-lg font-bold mb-2" style="color: #0F5132;">4. Begin Training</h4>
+                        <p class="text-gray-600">Start your journey to agricultural excellence</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Banner -->
+    <section class="py-12 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center">
+                <h3 class="text-2xl font-bold mb-4" style="color: #0F5132;">Have Questions About the Application?</h3>
+                <p class="text-lg text-gray-700 mb-6">Our friendly admissions team is here to help. Contact us anytime!</p>
+                
+                <div class="flex flex-col sm:flex-row gap-4 justify-center text-gray-700">
+                    <a href="tel:0723947740" class="flex items-center justify-center">
+                        <i class="fas fa-phone-alt mr-2" style="color: #0F5132;"></i>
+                        <span>072 394 7740</span>
+                    </a>
+                    <a href="https://wa.me/27832462421" class="flex items-center justify-center">
+                        <i class="fab fa-whatsapp mr-2" style="color: #25D366;"></i>
+                        <span>083 246 2421</span>
+                    </a>
+                    <a href="mailto:actionzprocon@gmail.com" class="flex items-center justify-center">
+                        <i class="fas fa-envelope mr-2" style="color: #0F5132;"></i>
+                        <span>actionzprocon@gmail.com</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 text-white" style="background-color: #0F5132;">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h4 class="text-xl font-bold mb-4">Actionz Procon</h4>
+                    <p class="text-gray-200 mb-4">AgriSETA-accredited agricultural training provider committed to empowering farmers and communities.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-white hover:text-[#D4A137] transition"><i class="fab fa-facebook-f text-xl"></i></a>
+                        <a href="#" class="text-white hover:text-[#D4A137] transition"><i class="fab fa-twitter text-xl"></i></a>
+                        <a href="#" class="text-white hover:text-[#D4A137] transition"><i class="fab fa-linkedin-in text-xl"></i></a>
+                        <a href="#" class="text-white hover:text-[#D4A137] transition"><i class="fab fa-instagram text-xl"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-xl font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-200 hover:text-[#D4A137] transition">Home</a></li>
+                        <li><a href="about.html" class="text-gray-200 hover:text-[#D4A137] transition">About Us</a></li>
+                        <li><a href="courses.html" class="text-gray-200 hover:text-[#D4A137] transition">Courses</a></li>
+                        <li><a href="accreditation.html" class="text-gray-200 hover:text-[#D4A137] transition">Accreditation</a></li>
+                        <li><a href="register.html" class="text-gray-200 hover:text-[#D4A137] transition">Apply Now</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-xl font-bold mb-4">Our Courses</h4>
+                    <ul class="space-y-2 text-gray-200">
+                        <li>Mixed Farming Systems</li>
+                        <li>Plant Production</li>
+                        <li>Poultry Production</li>
+                        <li>Animal Production</li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-xl font-bold mb-4">Contact Info</h4>
+                    <ul class="space-y-3 text-gray-200">
+                        <li><i class="fas fa-map-marker-alt mr-2"></i>Melmoth, KwaZulu-Natal</li>
+                        <li><i class="fas fa-phone mr-2"></i>072 394 7740</li>
+                        <li><i class="fab fa-whatsapp mr-2"></i>083 246 2421</li>
+                        <li><i class="fas fa-envelope mr-2"></i>actionzprocon@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-600 pt-6 text-center text-gray-200">
+                <p>&copy; 2024 Actionz Procon (Pty) Ltd. All rights reserved. | AgriSETA Accredited Training Provider</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/27832462421" target="_blank" class="fixed bottom-6 right-6 w-16 h-16 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-transform z-50" style="background-color: #25D366;">
+        <i class="fab fa-whatsapp text-3xl text-white"></i>
+    </a>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Form submission handler
+        document.getElementById('registrationForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form data
+            const formData = new FormData(this);
+            const data = {};
+            formData.forEach((value, key) => {
+                data[key] = value;
+            });
+            
+            console.log('Application submitted:', data);
+            
+            // Hide form and show success message
+            document.getElementById('applicationForm').style.display = 'none';
+            document.getElementById('successMessage').classList.add('active');
+            
+            // Scroll to success message
+            document.getElementById('successMessage').scrollIntoView({ behavior: 'smooth', block: 'center' });
+            
+            // In a real application, you would send this data to a server
+            // Example: 
+            // fetch('/api/submit-application', {
+            //     method: 'POST',
+            //     headers: { 'Content-Type': 'application/json' },
+            //     body: JSON.stringify(data)
+            // }).then(response => response.json())
+            //   .then(result => console.log(result));
+        });
+    </script>
+</body>
+</html>

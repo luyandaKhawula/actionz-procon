@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accreditation - Actionz Procon</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #0F5132 0%, #1a7a4d 100%);
+        }
+        .gold-accent {
+            color: #D4A137;
+        }
+        .gold-bg {
+            background-color: #D4A137;
+        }
+        .green-primary {
+            background-color: #0F5132;
+        }
+        .hover-lift {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .hover-lift:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+        .mobile-menu {
+            display: none;
+        }
+        .mobile-menu.active {
+            display: block;
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <!-- Header/Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <!-- Logo -->
+                <div class="flex items-center space-x-3">
+                    <img src="Actionz procon pty ltd logo.png" alt="Actionz Procon Logo" class="h-32 w-auto">
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <ul class="hidden md:flex space-x-8 items-center">
+                    <li><a href="index.html" class="text-gray-700 hover:text-[#0F5132] transition">Home</a></li>
+                    <li><a href="about.html" class="text-gray-700 hover:text-[#0F5132] transition">About Us</a></li>
+                    <li><a href="courses.html" class="text-gray-700 hover:text-[#0F5132] transition">Courses</a></li>
+                    <li><a href="accreditation.html" class="font-semibold" style="color: #0F5132;">Accreditation</a></li>
+                    <li><a href="contact.html" class="text-gray-700 hover:text-[#0F5132] transition">Contact</a></li>
+                    <li><a href="register.html" class="px-6 py-2 rounded-lg text-white font-semibold hover:opacity-90 transition" style="background-color: #D4A137;">Apply Now</a></li>
+                </ul>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobileMenuBtn" class="md:hidden text-2xl" style="color: #0F5132;">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+            
+            <!-- Mobile Navigation -->
+            <div id="mobileMenu" class="mobile-menu md:hidden mt-4 pb-4">
+                <ul class="flex flex-col space-y-3">
+                    <li><a href="index.html" class="block py-2 text-gray-700">Home</a></li>
+                    <li><a href="about.html" class="block py-2 text-gray-700">About Us</a></li>
+                    <li><a href="courses.html" class="block py-2 text-gray-700">Courses</a></li>
+                    <li><a href="accreditation.html" class="block py-2 font-semibold" style="color: #0F5132;">Accreditation</a></li>
+                    <li><a href="contact.html" class="block py-2 text-gray-700">Contact</a></li>
+                    <li><a href="register.html" class="block px-6 py-2 rounded-lg text-white font-semibold text-center" style="background-color: #D4A137;">Apply Now</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="hero-gradient text-white py-16">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Our Accreditation</h2>
+                <p class="text-xl text-gray-100">Officially recognized and accredited by South Africa's leading agricultural authorities</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Accreditation Section -->
+    <section class="py-16">
+        <div class="container mx-auto px-4">
+            <div class="max-w-6xl mx-auto">
+                <div class="bg-white rounded-2xl shadow-2xl p-8 md:p-12 mb-12">
+                    <div class="grid md:grid-cols-2 gap-12 items-center">
+                        <div>
+                            <div class="w-32 h-32 mx-auto md:mx-0 rounded-full flex items-center justify-center mb-6" style="background-color: #0F5132;">
+                                <i class="fas fa-certificate text-6xl text-white"></i>
+                            </div>
+                            <h3 class="text-3xl font-bold mb-4" style="color: #0F5132;">AgriSETA Accredited Provider</h3>
+                            <p class="text-lg text-gray-700 mb-4">Actionz Procon (Pty) Ltd is officially accredited by the Agricultural Sector Education and Training Authority (AgriSETA), ensuring that all our training programs meet the highest national standards.</p>
+                            <p class="text-lg text-gray-700">Our accreditation guarantees that your qualification will be nationally recognized and valued by employers throughout South Africa's agricultural sector.</p>
+                        </div>
+                        <div class="space-y-6">
+                            <div class="bg-gray-50 p-6 rounded-xl">
+                                <div class="flex items-center mb-3">
+                                    <i class="fas fa-check-circle text-3xl mr-4" style="color: #D4A137;"></i>
+                                    <h4 class="text-xl font-bold" style="color: #0F5132;">Quality Assurance</h4>
+                                </div>
+                                <p class="text-gray-700">Regular audits and assessments ensure consistent quality across all programs</p>
+                            </div>
+                            <div class="bg-gray-50 p-6 rounded-xl">
+                                <div class="flex items-center mb-3">
+                                    <i class="fas fa-check-circle text-3xl mr-4" style="color: #D4A137;"></i>
+                                    <h4 class="text-xl font-bold" style="color: #0F5132;">National Recognition</h4>
+                                </div>
+                                <p class="text-gray-700">Qualifications recognized by employers and institutions nationwide</p>
+                            </div>
+                            <div class="bg-gray-50 p-6 rounded-xl">
+                                <div class="flex items-center mb-3">
+                                    <i class="fas fa-check-circle text-3xl mr-4" style="color: #D4A137;"></i>
+                                    <h4 class="text-xl font-bold" style="color: #0F5132;">Industry Standards</h4>
+                                </div>
+                                <p class="text-gray-700">Curriculum aligned with current agricultural industry requirements</p>
+                            </div>
+                            <a href="Actionz Procon (Pty) Ltd.pdf" target="_blank" class="block px-6 py-2 rounded-lg text-white font-semibold text-center" style="background-color: #D4A137;">View Our Accreditation Certificate</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SAQA Registered Qualifications -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-12">
+                    <h3 class="text-3xl md:text-4xl font-bold mb-4" style="color: #0F5132;">SAQA Registered Qualifications</h3>
+                    <p class="text-xl text-gray-600">All our programs are registered with the South African Qualifications Authority</p>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-6">
+                    <!-- Qualification 1 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover-lift">
+                        <div class="flex items-start mb-4">
+                            <div class="w-12 h-12 rounded-full flex items-center justify-center mr-4" style="background-color: #D4A137;">
+                                <i class="fas fa-stamp text-xl text-white"></i>
+                            </div>
+                            <div>
+                                <div class="text-sm font-semibold mb-1" style="color: #D4A137;">SAQA ID: 48977</div>
+                                <h4 class="text-xl font-bold" style="color: #0F5132;">Mixed Farming Systems</h4>
+                            </div>
+                        </div>
+                        <p class="text-gray-700 mb-4">National Certificate in Mixed Farming Systems - NQF Level 2</p>
+                        <div class="flex items-center text-sm text-gray-600">
+                            <i class="fas fa-award mr-2" style="color: #0F5132;"></i>
+                            <span>Nationally Recognized Qualification</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Qualification 2 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover-lift">
+                        <div class="flex items-start mb-4">
+                            <div class="w-12 h-12 rounded-full flex items-center justify-center mr-4" style="background-color: #D4A137;">
+                                <i class="fas fa-stamp text-xl text-white"></i>
+                            </div>
+                            <div>
+                                <div class="text-sm font-semibold mb-1" style="color: #D4A137;">SAQA ID: 48975</div>
+                                <h4 class="text-xl font-bold" style="color: #0F5132;">Plant Production</h4>
+                            </div>
+                        </div>
+                        <p class="text-gray-700 mb-4">National Certificate in Plant Production - NQF Level 2</p>
+                        <div class="flex items-center text-sm text-gray-600">
+                            <i class="fas fa-award mr-2" style="color: #0F5132;"></i>
+                            <span>Nationally Recognized Qualification</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Qualification 3 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover-lift">
+                        <div class="flex items-start mb-4">
+                            <div class="w-12 h-12 rounded-full flex items-center justify-center mr-4" style="background-color: #D4A137;">
+                                <i class="fas fa-stamp text-xl text-white"></i>
+                            </div>
+                            <div>
+                                <div class="text-sm font-semibold mb-1" style="color: #D4A137;">SAQA ID: 49582</div>
+                                <h4 class="text-xl font-bold" style="color: #0F5132;">Poultry Production</h4>
+                            </div>
+                        </div>
+                        <p class="text-gray-700 mb-4">National Certificate in Poultry Production - NQF Level 2</p>
+                        <div class="flex items-center text-sm text-gray-600">
+                            <i class="fas fa-award mr-2" style="color: #0F5132;"></i>
+                            <span>Nationally Recognized Qualification</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Qualification 4 -->
+                    <div class="bg-white p-6 rounded-xl shadow-lg hover-lift">
+                        <div class="flex items-start mb-4">
+                            <div class="w-12 h-12 rounded-full flex items-center justify-center mr-4" style="background-color: #D4A137;">
+                                <i class="fas fa-stamp text-xl text-white"></i>
+                            </div>
+                            <div>
+                                <div class="text-sm font-semibold mb-1" style="color: #D4A137;">SAQA ID: 48976</div>
+                                <h4 class="text-xl font-bold" style="color: #0F5132;">Animal Production</h4>
+                            </div>
+                        </div>
+                        <p class="text-gray-700 mb-4">National Certificate in Animal Production - NQF Level 2</p>
+                        <div class="flex items-center text-sm text-gray-600">
+                            <i class="fas fa-award mr-2" style="color: #0F5132;"></i>
+                            <span>Nationally Recognized Qualification</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- What Accreditation Means Section -->
+    <!-- <section class="py-16">
+        <div class="container mx-auto px-4">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-12">
+                    <h3 class="text-3xl md:text-4xl font-bold mb-4" style="color: #0F5132;">What Accreditation Means For You</h3>
+                    <p class="text-xl text-gray-600">Understanding the benefits of studying with an accredited provider</p>
+                </div>
+                
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="text-center">
+                        <div class="w-20 h-20 mx-auto rounded-full flex items-center justify-center mb-4" style="background-color: #0F5132;">
+                            <i class="fas fa-briefcase text-3xl text-white"></i>
+                        </div>
+                        <h4 class="text-xl font-bold mb-3" style="color: #0F5132;">Employment Ready</h4>
+                        <p class="text-gray-700">Your qualification is recognized by employers across South Africa, improving your employment prospects significantly.</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="w-20 h-20 mx-auto rounded-full flex items-center justify-center mb-4" style="background-color: #0F5132;">
+                            <i class="fas fa-graduation-cap text-3xl text-white"></i>
+                        </div>
+                        <h4 class="text-xl font-bold mb-3" style="color: #0F5132;">Further Studies</h4>
+                        <p class="text-gray-700">Your NQF Level 2 certificate provides a pathway to higher-level agricultural qualifications and advanced training.</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="w-20 h-20 mx-auto rounded-full flex items-center justify-center mb-4" style="background-color: #0F5132;">
+                            <i class="fas fa-shield-alt text-3xl text-white"></i>
+                        </div>
+                        <h4 class="text-xl font-bold mb-3" style="color: #0F5132;">Quality Guarantee</h4>
+                        <p class="text-gray-700">Accreditation ensures you receive training that meets strict quality standards set by industry and government.</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="w-20 h-20 mx-auto rounded-full flex items-center justify-center mb-4" style="background-color: #0F5132;">
+                            <i class="fas fa-handshake text-3xl text-white"></i>
+                        </div>
+                        <h4 class="text-xl font-bold mb-3" style="color: #0F5132;">Industry Connections</h4>
+                        <p class="text-gray-700">Accredited providers maintain strong industry partnerships, providing networking and job placement opportunities.</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="w-20 h-20 mx-auto rounded-full flex items-center justify-center mb-4" style="background-color: #0F5132;">
+                            <i class="fas fa-book text-3xl text-white"></i>
+                        </div>
+                        <h4 class="text-xl font-bold mb-3" style="color: #0F5132;">Current Curriculum</h4>
+                        <p class="text-gray-700">Regular reviews ensure training content remains relevant to current agricultural practices and technologies.</p>
+                    </div>
+                    
+                    <div class="text-center">
+                        <div class="w-20 h-20 mx-auto rounded-full flex items-center justify-center mb-4" style="background-color: #0F5132;">
+                            <i class="fas fa-check-double text-3xl text-white"></i>
+                        </div>
+                        <h4 class="text-xl font-bold mb-3" style="color: #0F5132;">Verified Assessment</h4>
+                        <p class="text-gray-700">All assessments follow standardized, moderated processes ensuring fair and consistent evaluation.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- NQF Level Explanation -->
+    <!-- <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="max-w-6xl mx-auto">
+                <div class="bg-white rounded-2xl shadow-lg p-8 md:p-12">
+                    <div class="text-center mb-8">
+                        <h3 class="text-3xl md:text-4xl font-bold mb-4" style="color: #0F5132;">Understanding NQF Level 2</h3>
+                        <p class="text-xl text-gray-600">What does NQF Level 2 mean for your qualification?</p>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-2 gap-8">
+                        <div>
+                            <h4 class="text-2xl font-bold mb-4" style="color: #0F5132;">About NQF Level 2</h4>
+                            <p class="text-gray-700 mb-4">The National Qualifications Framework (NQF) is South Africa's system for organizing all qualifications. Level 2 qualifications are designed for learners who have completed basic education and want to develop practical, job-ready skills.</p>
+                            <p class="text-gray-700 mb-4">Our NQF Level 2 programs provide you with foundational agricultural knowledge and hands-on skills that make you immediately employable in the farming sector.</p>
+                            <p class="text-gray-700">Upon completion, you can either enter the workforce or continue to NQF Level 3 and 4 qualifications for more advanced training.</p>
+                        </div>
+                        
+                        <div class="bg-gray-50 p-6 rounded-xl">
+                            <h4 class="text-xl font-bold mb-4" style="color: #0F5132;">NQF Level 2 Competencies</h4>
+                            <ul class="space-y-3">
+                                <li class="flex items-start">
+                                    <i class="fas fa-check mr-3 mt-1" style="color: #D4A137;"></i>
+                                    <span class="text-gray-700">Perform routine tasks under general supervision</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check mr-3 mt-1" style="color: #D4A137;"></i>
+                                    <span class="text-gray-700">Apply basic agricultural principles and practices</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check mr-3 mt-1" style="color: #D4A137;"></i>
+                                    <span class="text-gray-700">Make simple decisions within defined contexts</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check mr-3 mt-1" style="color: #D4A137;"></i>
+                                    <span class="text-gray-700">Work effectively as part of a farming team</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check mr-3 mt-1" style="color: #D4A137;"></i>
+                                    <span class="text-gray-700">Use basic tools and equipment safely</span>
+                                </li>
+                                <li class="flex items-start">
+                                    <i class="fas fa-check mr-3 mt-1" style="color: #D4A137;"></i>
+                                    <span class="text-gray-700">Communicate effectively in agricultural settings</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Accreditation Bodies -->
+    <section class="py-16">
+        <div class="container mx-auto px-4">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-12">
+                    <h3 class="text-3xl md:text-4xl font-bold mb-4" style="color: #0F5132;">Our Accrediting Bodies</h3>
+                    <p class="text-xl text-gray-600">Recognized by leading South African agricultural and education authorities</p>
+                </div>
+                
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-white p-8 rounded-xl shadow-lg text-center hover-lift">
+                        <div class="w-24 h-24 mx-auto rounded-full flex items-center justify-center mb-6" style="background-color: #0F5132;">
+                            <i class="fas fa-tractor text-4xl text-white"></i>
+                        </div>
+                        <h4 class="text-xl font-bold mb-3" style="color: #0F5132;">AgriSETA</h4>
+                        <p class="text-gray-700 mb-4">Agricultural Sector Education and Training Authority</p>
+                        <p class="text-sm text-gray-600">The primary accrediting body for agricultural training in South Africa, ensuring quality and relevance.</p>
+                    </div>
+                    
+                    <div class="bg-white p-8 rounded-xl shadow-lg text-center hover-lift">
+                        <div class="w-24 h-24 mx-auto rounded-full flex items-center justify-center mb-6" style="background-color: #D4A137;">
+                            <i class="fas fa-award text-4xl text-white"></i>
+                        </div>
+                        <h4 class="text-xl font-bold mb-3" style="color: #0F5132;">SAQA</h4>
+                        <p class="text-gray-700 mb-4">South African Qualifications Authority</p>
+                        <p class="text-sm text-gray-600">Ensures all qualifications meet national standards and are registered on the NQF.</p>
+                    </div>
+                    
+                    <div class="bg-white p-8 rounded-xl shadow-lg text-center hover-lift">
+                        <div class="w-24 h-24 mx-auto rounded-full flex items-center justify-center mb-6" style="background-color: #0F5132;">
+                            <i class="fas fa-certificate text-4xl text-white"></i>
+                        </div>
+                        <h4 class="text-xl font-bold mb-3" style="color: #0F5132;">QCTO</h4>
+                        <p class="text-gray-700 mb-4">Quality Council for Trades & Occupations</p>
+                        <p class="text-sm text-gray-600">Oversees quality assurance for occupational qualifications in South Africa.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16" style="background: linear-gradient(135deg, #0F5132 0%, #1a7a4d 100%);">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center text-white">
+                <h3 class="text-3xl md:text-4xl font-bold mb-6">Study With Confidence at an Accredited Provider</h3>
+                <p class="text-xl mb-8 text-gray-100">Join hundreds of successful graduates who have earned nationally recognized qualifications through our accredited programs.</p>
+                
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="register.html" class="px-8 py-4 rounded-lg text-white font-bold text-lg hover:opacity-90 transition shadow-lg" style="background-color: #D4A137;">
+                        <i class="fas fa-edit mr-2"></i>Apply Now
+                    </a>
+                    <a href="courses.html" class="px-8 py-4 bg-white rounded-lg font-bold text-lg hover:bg-gray-100 transition shadow-lg" style="color: #0F5132;">
+                        <i class="fas fa-graduation-cap mr-2"></i>View Our Courses
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 text-white" style="background-color: #0F5132;">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h4 class="text-xl font-bold mb-4">Actionz Procon</h4>
+                    <p class="text-gray-200 mb-4">AgriSETA-accredited agricultural training provider committed to empowering farmers and communities.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-white hover:text-[#D4A137] transition"><i class="fab fa-facebook-f text-xl"></i></a>
+                        <a href="#" class="text-white hover:text-[#D4A137] transition"><i class="fab fa-twitter text-xl"></i></a>
+                        <a href="#" class="text-white hover:text-[#D4A137] transition"><i class="fab fa-linkedin-in text-xl"></i></a>
+                        <a href="#" class="text-white hover:text-[#D4A137] transition"><i class="fab fa-instagram text-xl"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-xl font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-200 hover:text-[#D4A137] transition">Home</a></li>
+                        <li><a href="about.html" class="text-gray-200 hover:text-[#D4A137] transition">About Us</a></li>
+                        <li><a href="courses.html" class="text-gray-200 hover:text-[#D4A137] transition">Courses</a></li>
+                        <li><a href="accreditation.html" class="text-gray-200 hover:text-[#D4A137] transition">Accreditation</a></li>
+                        <li><a href="register.html" class="text-gray-200 hover:text-[#D4A137] transition">Apply Now</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-xl font-bold mb-4">Our Courses</h4>
+                    <ul class="space-y-2 text-gray-200">
+                        <li>Mixed Farming Systems</li>
+                        <li>Plant Production</li>
+                        <li>Poultry Production</li>
+                        <li>Animal Production</li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-xl font-bold mb-4">Contact Info</h4>
+                    <ul class="space-y-3 text-gray-200">
+                        <li><i class="fas fa-map-marker-alt mr-2"></i>Melmoth, KwaZulu-Natal</li>
+                        <li><i class="fas fa-phone mr-2"></i>072 394 7740</li>
+                        <li><i class="fab fa-whatsapp mr-2"></i>083 246 2421</li>
+                        <li><i class="fas fa-envelope mr-2"></i>actionzprocon@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-600 pt-6 text-center text-gray-200">
+                <p>&copy; 2024 Actionz Procon (Pty) Ltd. All rights reserved. | AgriSETA Accredited Training Provider</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/27832462421" target="_blank" class="fixed bottom-6 right-6 w-16 h-16 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-transform z-50" style="background-color: #25D366;">
+        <i class="fab fa-whatsapp text-3xl text-white"></i>
+    </a>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
