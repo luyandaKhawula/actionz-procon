@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Actionz Procon</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #0F5132 0%, #1a7a4d 100%);
+        }
+        .gold-accent {
+            color: #D4A137;
+        }
+        .gold-bg {
+            background-color: #D4A137;
+        }
+        .green-primary {
+            background-color: #0F5132;
+        }
+        .hover-lift {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .hover-lift:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+        .mobile-menu {
+            display: none;
+        }
+        .mobile-menu.active {
+            display: block;
+        }
+        .success-message {
+            display: none;
+        }
+        .success-message.active {
+            display: block;
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <!-- Header/Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <!-- Logo -->
+                <div class="flex items-center space-x-3">
+                    <img src="https://www.genspark.ai/api/files/s/ABm6a7W6" alt="Actionz Procon Logo" class="h-16 w-auto">
+                    <div>
+                        <h1 class="text-xl font-bold" style="color: #0F5132;">Actionz Procon</h1>
+                        <p class="text-xs text-gray-600">Agricultural Training Excellence</p>
+                    </div>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <ul class="hidden md:flex space-x-8 items-center">
+                    <li><a href="index.html" class="text-gray-700 hover:text-[#0F5132] transition">Home</a></li>
+                    <li><a href="about.html" class="text-gray-700 hover:text-[#0F5132] transition">About Us</a></li>
+                    <li><a href="courses.html" class="text-gray-700 hover:text-[#0F5132] transition">Courses</a></li>
+                    <li><a href="accreditation.html" class="text-gray-700 hover:text-[#0F5132] transition">Accreditation</a></li>
+                    <li><a href="contact.html" class="font-semibold" style="color: #0F5132;">Contact</a></li>
+                    <li><a href="register.html" class="px-6 py-2 rounded-lg text-white font-semibold hover:opacity-90 transition" style="background-color: #D4A137;">Apply Now</a></li>
+                </ul>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobileMenuBtn" class="md:hidden text-2xl" style="color: #0F5132;">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+            
+            <!-- Mobile Navigation -->
+            <div id="mobileMenu" class="mobile-menu md:hidden mt-4 pb-4">
+                <ul class="flex flex-col space-y-3">
+                    <li><a href="index.html" class="block py-2 text-gray-700">Home</a></li>
+                    <li><a href="about.html" class="block py-2 text-gray-700">About Us</a></li>
+                    <li><a href="courses.html" class="block py-2 text-gray-700">Courses</a></li>
+                    <li><a href="accreditation.html" class="block py-2 text-gray-700">Accreditation</a></li>
+                    <li><a href="contact.html" class="block py-2 font-semibold" style="color: #0F5132;">Contact</a></li>
+                    <li><a href="register.html" class="block px-6 py-2 rounded-lg text-white font-semibold text-center" style="background-color: #D4A137;">Apply Now</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="hero-gradient text-white py-16">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">Contact Us</h2>
+                <p class="text-xl text-gray-100">We're here to answer your questions and help you start your agricultural training journey</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Information Cards -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="max-w-6xl mx-auto">
+                <div class="grid md:grid-cols-3 gap-6 mb-12">
+                    <!-- Phone Card -->
+                    <div class="bg-white p-8 rounded-xl shadow-lg text-center hover-lift">
+                        <div class="w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4" style="background-color: #0F5132;">
+                            <i class="fas fa-phone-alt text-2xl text-white"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3" style="color: #0F5132;">Call Us</h3>
+                        <p class="text-gray-600 mb-3">Speak to our admissions team</p>
+                        <a href="tel:0723947740" class="text-lg font-semibold hover:underline" style="color: #D4A137;">072 394 7740</a>
+                        <p class="text-sm text-gray-500 mt-2">Mon-Fri: 8:00 AM - 5:00 PM</p>
+                    </div>
+                    
+                    <!-- WhatsApp Card -->
+                    <div class="bg-white p-8 rounded-xl shadow-lg text-center hover-lift">
+                        <div class="w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4" style="background-color: #25D366;">
+                            <i class="fab fa-whatsapp text-2xl text-white"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3" style="color: #0F5132;">WhatsApp</h3>
+                        <p class="text-gray-600 mb-3">Quick response via WhatsApp</p>
+                        <a href="https://wa.me/27832462421" target="_blank" class="text-lg font-semibold hover:underline" style="color: #D4A137;">083 246 2421</a>
+                        <p class="text-sm text-gray-500 mt-2">Fast replies during business hours</p>
+                    </div>
+                    
+                    <!-- Email Card -->
+                    <div class="bg-white p-8 rounded-xl shadow-lg text-center hover-lift">
+                        <div class="w-16 h-16 mx-auto rounded-full flex items-center justify-center mb-4" style="background-color: #0F5132;">
+                            <i class="fas fa-envelope text-2xl text-white"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3" style="color: #0F5132;">Email Us</h3>
+                        <p class="text-gray-600 mb-3">Send us an email anytime</p>
+                        <a href="mailto:actionzprocon@gmail.com" class="text-lg font-semibold hover:underline break-all" style="color: #D4A137;">actionzprocon@gmail.com</a>
+                        <p class="text-sm text-gray-500 mt-2">We respond within 24 hours</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form & Map Section -->
+    <section class="py-16">
+        <div class="container mx-auto px-4">
+            <div class="max-w-6xl mx-auto">
+                <div class="grid md:grid-cols-2 gap-12">
+                    <!-- Contact Form -->
+                    <div>
+                        <h3 class="text-3xl font-bold mb-6" style="color: #0F5132;">Send Us a Message</h3>
+                        <p class="text-gray-700 mb-8">Fill out the form below and we'll get back to you as soon as possible.</p>
+                        
+                        <!-- Success Message -->
+                        <div id="contactSuccessMessage" class="success-message mb-6 bg-green-50 border-2 border-green-500 rounded-lg p-6">
+                            <div class="flex items-start">
+                                <i class="fas fa-check-circle text-3xl text-green-500 mr-4"></i>
+                                <div>
+                                    <h4 class="text-lg font-bold text-green-800 mb-2">Message Sent Successfully!</h4>
+                                    <p class="text-green-700">Thank you for contacting us. We'll respond to your message within 24 hours.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <form id="contactForm" class="space-y-6">
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-700 mb-2">
+                                    Your Name <span class="text-red-500">*</span>
+                                </label>
+                                <input type="text" name="name" required 
+                                       class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#0F5132] focus:border-transparent"
+                                       placeholder="Enter your full name">
+                            </div>
+                            
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-700 mb-2">
+                                    Email Address <span class="text-red-500">*</span>
+                                </label>
+                                <input type="email" name="email" required 
+                                       class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#0F5132] focus:border-transparent"
+                                       placeholder="your.email@example.com">
+                            </div>
+                            
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-700 mb-2">
+                                    Phone Number <span class="text-red-500">*</span>
+                                </label>
+                                <input type="tel" name="phone" required 
+                                       class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#0F5132] focus:border-transparent"
+                                       placeholder="e.g., 072 123 4567">
+                            </div>
+                            
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-700 mb-2">
+                                    Subject <span class="text-red-500">*</span>
+                                </label>
+                                <select name="subject" required 
+                                        class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#0F5132] focus:border-transparent">
+                                    <option value="">Select a subject</option>
+                                    <option value="General Inquiry">General Inquiry</option>
+                                    <option value="Course Information">Course Information</option>
+                                    <option value="Application Status">Application Status</option>
+                                    <option value="Accreditation Question">Accreditation Question</option>
+                                    <option value="Partnership Opportunity">Partnership Opportunity</option>
+                                    <option value="Other">Other</option>
+                                </select>
+                            </div>
+                            
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-700 mb-2">
+                                    Message <span class="text-red-500">*</span>
+                                </label>
+                                <textarea name="message" required rows="5"
+                                          class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-[#0F5132] focus:border-transparent"
+                                          placeholder="Tell us how we can help you..."></textarea>
+                            </div>
+                            
+                            <button type="submit" 
+                                    class="w-full px-6 py-4 rounded-lg text-white font-bold text-lg hover:opacity-90 transition shadow-lg" 
+                                    style="background-color: #D4A137;">
+                                <i class="fas fa-paper-plane mr-2"></i>Send Message
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Location & Map -->
+                    <div>
+                        <h3 class="text-3xl font-bold mb-6" style="color: #0F5132;">Visit Our Office</h3>
+                        <p class="text-gray-700 mb-8">Located in the heart of Melmoth, KwaZulu-Natal. Come visit us to learn more about our programs.</p>
+                        
+                        <div class="bg-white p-6 rounded-xl shadow-lg mb-8">
+                            <div class="space-y-4">
+                                <div class="flex items-start">
+                                    <i class="fas fa-map-marker-alt text-2xl mr-4 mt-1" style="color: #D4A137;"></i>
+                                    <div>
+                                        <h4 class="font-bold mb-1" style="color: #0F5132;">Physical Address</h4>
+                                        <p class="text-gray-700">Melmoth, KwaZulu-Natal<br>South Africa</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-start">
+                                    <i class="fas fa-clock text-2xl mr-4 mt-1" style="color: #D4A137;"></i>
+                                    <div>
+                                        <h4 class="font-bold mb-1" style="color: #0F5132;">Office Hours</h4>
+                                        <p class="text-gray-700">Monday - Friday: 8:00 AM - 5:00 PM<br>Saturday: 9:00 AM - 1:00 PM<br>Sunday: Closed</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="flex items-start">
+                                    <i class="fas fa-phone text-2xl mr-4 mt-1" style="color: #D4A137;"></i>
+                                    <div>
+                                        <h4 class="font-bold mb-1" style="color: #0F5132;">Phone Numbers</h4>
+                                        <p class="text-gray-700">
+                                            Office: <a href="tel:0723947740" class="hover:underline">072 394 7740</a><br>
+                                            WhatsApp: <a href="https://wa.me/27832462421" class="hover:underline">083 246 2421</a>
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Google Map Embed -->
+                        <div class="rounded-xl overflow-hidden shadow-lg" style="height: 400px;">
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d56489.89392847279!2d31.33!3d-28.58!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1ef1a8c8e8c8c8c8%3A0x1234567890abcdef!2sMelmoth%2C%20KwaZulu-Natal!5e0!3m2!1sen!2sza!4v1234567890123!5m2!1sen!2sza" 
+                                width="100%" 
+                                height="100%" 
+                                style="border:0;" 
+                                allowfullscreen="" 
+                                loading="lazy" 
+                                referrerpolicy="no-referrer-when-downgrade">
+                            </iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-12">
+                    <h3 class="text-3xl md:text-4xl font-bold mb-4" style="color: #0F5132;">Frequently Asked Questions</h3>
+                    <p class="text-xl text-gray-600">Quick answers to common questions</p>
+                </div>
+                
+                <div class="space-y-4">
+                    <div class="bg-white rounded-lg shadow-md p-6">
+                        <h4 class="text-lg font-bold mb-2" style="color: #0F5132;">What are your course start dates?</h4>
+                        <p class="text-gray-700">We have multiple intake periods throughout the year. Contact us to find out about upcoming start dates for your chosen program.</p>
+                    </div>
+                    
+                    <div class="bg-white rounded-lg shadow-md p-6">
+                        <h4 class="text-lg font-bold mb-2" style="color: #0F5132;">Do you offer financial assistance or payment plans?</h4>
+                        <p class="text-gray-700">Yes, we work with various funding partners and can discuss payment plan options. Contact our admissions team for details.</p>
+                    </div>
+                    
+                    <div class="bg-white rounded-lg shadow-md p-6">
+                        <h4 class="text-lg font-bold mb-2" style="color: #0F5132;">What are the entry requirements for your programs?</h4>
+                        <p class="text-gray-700">Minimum requirement is Grade 9 or equivalent. Specific requirements vary by program. We also consider your passion for agriculture and commitment to learning.</p>
+                    </div>
+                    
+                    <div class="bg-white rounded-lg shadow-md p-6">
+                        <h4 class="text-lg font-bold mb-2" style="color: #0F5132;">How long does it take to complete a course?</h4>
+                        <p class="text-gray-700">Most of our NQF Level 2 programs take 12-18 months to complete, including both theoretical and practical components.</p>
+                    </div>
+                    
+                    <div class="bg-white rounded-lg shadow-md p-6">
+                        <h4 class="text-lg font-bold mb-2" style="color: #0F5132;">Do you provide accommodation for students?</h4>
+                        <p class="text-gray-700">Please contact us to discuss accommodation options and recommendations for students coming from outside the Melmoth area.</p>
+                    </div>
+                </div>
+                
+                <div class="text-center mt-8">
+                    <p class="text-gray-700 mb-4">Still have questions?</p>
+                    <a href="#contactForm" class="inline-block px-8 py-3 rounded-lg text-white font-semibold hover:opacity-90 transition" style="background-color: #0F5132;">
+                        Contact Us Now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-16" style="background: linear-gradient(135deg, #0F5132 0%, #1a7a4d 100%);">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto text-center text-white">
+                <h3 class="text-3xl md:text-4xl font-bold mb-6">Ready to Start Your Training?</h3>
+                <p class="text-xl mb-8 text-gray-100">Don't wait! Apply today and begin your journey to agricultural excellence.</p>
+                
+                <a href="register.html" class="inline-block px-8 py-4 rounded-lg text-white font-bold text-lg hover:opacity-90 transition shadow-lg" style="background-color: #D4A137;">
+                    <i class="fas fa-edit mr-2"></i>Apply Now
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-12 text-white" style="background-color: #0F5132;">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h4 class="text-xl font-bold mb-4">Actionz Procon</h4>
+                    <p class="text-gray-200 mb-4">AgriSETA-accredited agricultural training provider committed to empowering farmers and communities.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-white hover:text-[#D4A137] transition"><i class="fab fa-facebook-f text-xl"></i></a>
+                        <a href="#" class="text-white hover:text-[#D4A137] transition"><i class="fab fa-twitter text-xl"></i></a>
+                        <a href="#" class="text-white hover:text-[#D4A137] transition"><i class="fab fa-linkedin-in text-xl"></i></a>
+                        <a href="#" class="text-white hover:text-[#D4A137] transition"><i class="fab fa-instagram text-xl"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 class="text-xl font-bold mb-4">Quick Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-200 hover:text-[#D4A137] transition">Home</a></li>
+                        <li><a href="about.html" class="text-gray-200 hover:text-[#D4A137] transition">About Us</a></li>
+                        <li><a href="courses.html" class="text-gray-200 hover:text-[#D4A137] transition">Courses</a></li>
+                        <li><a href="accreditation.html" class="text-gray-200 hover:text-[#D4A137] transition">Accreditation</a></li>
+                        <li><a href="register.html" class="text-gray-200 hover:text-[#D4A137] transition">Apply Now</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-xl font-bold mb-4">Our Courses</h4>
+                    <ul class="space-y-2 text-gray-200">
+                        <li>Mixed Farming Systems</li>
+                        <li>Plant Production</li>
+                        <li>Poultry Production</li>
+                        <li>Animal Production</li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="text-xl font-bold mb-4">Contact Info</h4>
+                    <ul class="space-y-3 text-gray-200">
+                        <li><i class="fas fa-map-marker-alt mr-2"></i>Melmoth, KwaZulu-Natal</li>
+                        <li><i class="fas fa-phone mr-2"></i>072 394 7740</li>
+                        <li><i class="fab fa-whatsapp mr-2"></i>083 246 2421</li>
+                        <li><i class="fas fa-envelope mr-2"></i>actionzprocon@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-600 pt-6 text-center text-gray-200">
+                <p>&copy; 2024 Actionz Procon (Pty) Ltd. All rights reserved. | AgriSETA Accredited Training Provider</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/27832462421" target="_blank" class="fixed bottom-6 right-6 w-16 h-16 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-transform z-50" style="background-color: #25D366;">
+        <i class="fab fa-whatsapp text-3xl text-white"></i>
+    </a>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Contact form submission handler
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form data
+            const formData = new FormData(this);
+            const data = {};
+            formData.forEach((value, key) => {
+                data[key] = value;
+            });
+            
+            console.log('Contact form submitted:', data);
+            
+            // Show success message
+            document.getElementById('contactSuccessMessage').classList.add('active');
+            
+            // Reset form
+            this.reset();
+            
+            // Scroll to success message
+            document.getElementById('contactSuccessMessage').scrollIntoView({ behavior: 'smooth', block: 'center' });
+            
+            // Hide success message after 5 seconds
+            setTimeout(() => {
+                document.getElementById('contactSuccessMessage').classList.remove('active');
+            }, 5000);
+            
+            // In a real application, you would send this data to a server
+        });
+    </script>
+</body>
+</html>
